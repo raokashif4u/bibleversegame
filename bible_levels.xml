@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Bible>
+  <Chapter name="Genesis">
+    <Verse id="Genesis_1_1">
+      <Text>In the beginning God created the heavens and the earth.</Text>
+      <MissingWords>BEGINNING,GOD,CREATED,HEAVENS,EARTH</MissingWords>
+    </Verse>
+    <Verse id="Genesis_1_2">
+      <Text>Now the earth was formless and empty, darkness was over the surface of the deep.</Text>
+      <MissingWords>EARTH,FORMLESS,EMPTY,DARKNESS,SURFACE,DEEP</MissingWords>
+    </Verse>
+    <Verse id="Genesis_1_3">
+      <Text>And God said Let there be light and there was light.</Text>
+      <MissingWords>GOD,SAID,LIGHT</MissingWords>
+    </Verse>
+  </Chapter>
+
+  <Chapter name="John">
+    <Verse id="John_13_34">
+      <Text>Love one another as I have loved you.</Text>
+      <MissingWords>LOVE,ONE,ANOTHER,AS,HAVE,LOVED,YOU</MissingWords>
+    </Verse>
+    <Verse id="John_3_16">
+      <Text>For God so loved the world that he gave his only Son.</Text>
+      <MissingWords>GOD,LOVED,WORLD,GAVE,SON</MissingWords>
+    </Verse>
+    <Verse id="John_8_12">
+      <Text>I am the light of the world whoever follows me will never walk in darkness but will have the light of life.</Text>
+      <MissingWords>LIGHT,WORLD,FOLLOWS,DARKNESS,LIFE</MissingWords>
+    </Verse>
+  </Chapter>
+</Bible>
