@@ -3,7 +3,7 @@
   <Chapter name="Genesis">
     <Verse id="Genesis_1_1">
       <Text>In the beginning God created the heavens and the earth.</Text>
-      <MissingWords>BEGINNING,GOD,CREATED,HEAVENS,EARTH</MissingWords>
+      <MissingWords>GOD,CREATED,HEAVENS,EARTH</MissingWords>
     </Verse>
     <Verse id="Genesis_1_2">
       <Text>Now the earth was formless and empty, darkness was over the surface of the deep.</Text>
